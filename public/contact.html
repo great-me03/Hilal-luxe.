@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Hilal Luxe</title>
+  <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <a href="index.html" class="brand">
+        <div class="logo">HL</div>
+        <div>
+          <h1>Hilal Luxe</h1>
+          <p>Curated · Classy · Timeless</p>
+        </div>
+      </a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main style="margin-top:26px">
+      <div style="display:grid;grid-template-columns:1fr 380px;gap:18px">
+        <div class="contact-card">
+          <h2>Get in touch</h2>
+          <p style="color:var(--muted)">Questions about products, shipping, or custom orders? Send us a message — we reply within 24–48 hours.</p>
+
+          <!-- NOTE: no backend — this is a static form. You can wire to Formspree / Netlify forms later. -->
+          <form style="margin-top:12px" method="POST" action="#">
+            <div class="form-row">
+              <input type="text" name="name" placeholder="Your name" required>
+              <input type="email" name="email" placeholder="Email address" required>
+            </div>
+            <div style="margin-top:12px">
+              <input type="text" name="subject" placeholder="Subject">
+            </div>
+            <div style="margin-top:12px">
+              <textarea name="message" placeholder="Your message"></textarea>
+            </div>
+            <div style="margin-top:12px">
+              <button class="btn-submit" type="submit">Send Message</button>
+            </div>
+          </form>
+        </div>
+
+        <aside class="contact-card" style="display:flex;flex-direction:column;gap:10px;justify-content:center">
+          <h3>Visit / Contact</h3>
+          <p style="color:var(--muted)">Office HQ — Portland, OR, USA</p>
+          <p style="color:var(--muted)">Email: hello@hilalluxe.example</p>
+          <p style="color:var(--muted)">Phone: +1 555 123 4567</p>
+
+          <div style="margin-top:12px">
+            <h4 style="margin:0 0 6px">Store Hours</h4>
+            <p style="color:var(--muted);margin:0">Mon — Fri: 9am — 6pm</p>
+            <p style="color:var(--muted);margin:0">Sat — Sun: Closed</p>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer" style="margin-top:28px">
+      <div class="container" style="padding:0">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <h3>Hilal Luxe</h3>
+            <p style="color:rgba(255,255,255,0.8);margin-top:8px">A boutique selection for refined living.</p>
+          </div>
+          <div>
+            <h4 style="color:#fff;margin-top:0">Shop</h4>
+            <div class="footer-links">
+              <a href="products.html">All Products</a>
+            </div>
+          </div>
+          <div>
+            <h4 style="color:#fff;margin-top:0">Support</h4>
+            <div class="footer-links">
+              <a href="contact.html">Contact</a>
+            </div>
+          </div>
+        </div>
+        <div class="copy">© 2025 Hilal Luxe · All rights reserved</div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
